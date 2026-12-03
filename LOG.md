@@ -1,14 +1,4 @@
 # LOG
-
-<!-- One entry per milestone (or per session). Newest at the top. -->
-
-## YYYY-MM-DD · M? · <title>
-
-- **What I built:**
-- **What I understood:**
-- **What confused me:**
-- **Next:**
-
 ## 2026-12-03 · M0a · Python & NumPy from zero (Station SY)
 
 - **What I built:** `scripts/si_numbers.py`, my first script written from a blank
@@ -36,4 +26,4 @@
     the primitive cell's volume. Rule: count and volume must come from the
     same box (2 atoms per primitive cell, or 8 per cube).
   - `axis` is still confusing; `axis=2` doesn't exist on a 2D array.
-- **Next:** SY flip cards, fix the CI workflow, then Station S0 (tests).
+- **Next:** SY flip cards, then Station S0 (tests).
